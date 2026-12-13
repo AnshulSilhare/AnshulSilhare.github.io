@@ -35,17 +35,3 @@ jobs:
           fi
 
       # ── Add more apps below as you deploy them ───────────────
-
-      - name: Ping Job Market Analysis App
-        run: |
-          HTTP_STATUS=$(curl -s -o /dev/null -w "%{http_code}" \
-            --max-time 30 \
-            "https://anshul-job-market.streamlit.app")
-          echo "Job Market app responded with HTTP $HTTP_STATUS"
-
-      - name: Ping DataCo SCM Dashboard (legacy / placeholder)
-        run: |
-          HTTP_STATUS=$(curl -s -o /dev/null -w "%{http_code}" \
-            --max-time 30 \
-            "https://anshul-dataco-scm.streamlit.app")
-          echo "DataCo SCM app responded with HTTP $HTTP_STATUS"

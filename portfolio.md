@@ -50,7 +50,7 @@ Operations & Analytics · WeSchool Mumbai
 
 [github.com/AnshulSilhare](https://github.com/AnshulSilhare)
 
-🎓PGDM Research & Business Analytics '27 · GPA 8.69
+🎓PGDM Research & Business Analytics '27 · GPA 8.81
 
 🏢Supply Chain Analytics Intern @ Nerolac Nerofix Pvt Ltd
 
@@ -763,7 +763,7 @@ PGDM in Research & Business Analytics
 
 WeSchool (Welingkar Institute of Management) · Mumbai
 
-GPA 8.69Specialisation: Operations ManagementOngoing
+GPA 8.81Specialisation: Operations ManagementOngoing
 
 2025
 
